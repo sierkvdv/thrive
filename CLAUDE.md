@@ -1,4 +1,4 @@
-# Oerbeest (Thrive-fork, "deel 2 van Spore", Sierk)
+# Oerbeest (Thrive-fork, bedoeld als deel 2 van Spore; Sierk)
 
 Fork van Revolutionary-Games/Thrive (GPL-3; wat we erop bouwen blijft open-source).
 Doel: een Spore-achtig evolutiespel. Cel -> meercellig -> vis -> land, jij ontwerpt en paart je soort door de eeuwen.
